@@ -1,0 +1,9 @@
+# Never commit these
+*.pem
+*.key
+*.env
+.env*
+wp-config.php
+# AWS credentials
+credentials
+config
